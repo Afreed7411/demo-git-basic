@@ -1,1 +1,1 @@
-print("hello world2")
+print("hello world and welcome to Ethnotech")
